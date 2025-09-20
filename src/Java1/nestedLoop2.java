@@ -1,0 +1,25 @@
+package Java1;
+
+public class nestedLoop2 {
+	public static void main(String1[] args) {
+		
+		for(int i=1;i<=5;i++)
+		{
+			for(int j=5;j>=i;j--)
+			{
+				System.out.print(" * ");
+			}
+			System.out.println();
+		}
+		for(int a=2;a<=5;a++)
+		{
+			for(int b=1;b<=a;b++)
+			{
+				System.out.print(" * ");
+			}
+			System.out.println();
+		}
+		
+	}
+
+}
